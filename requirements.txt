@@ -1,0 +1,15 @@
+openai
+pymupdf
+pillow
+faiss-cpu
+python-dotenv
+fastapi
+uvicorn
+streamlit
+pydantic
+numpy
+python-multipart
+transformers>=4.45.0
+torch
+sentence-transformers
+accelerate>=0.34.0
